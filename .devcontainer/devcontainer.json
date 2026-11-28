@@ -1,0 +1,22 @@
+{
+  "name": "codespace-setup (Tailscale)",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "runArgs": ["--device=/dev/net/tun"],
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "installZsh": true,
+      "configureZshAsDefaultShell": true
+    },
+    "ghcr.io/tailscale/codespace/tailscale": {
+      "version": "latest"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["tailscale.vscode-tailscale"]
+    }
+  },
+  "hostRequirements": {
+    "cpus": 2
+  }
+}
